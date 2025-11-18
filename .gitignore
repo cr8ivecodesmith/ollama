@@ -1,0 +1,45 @@
+# Ignore Windows system files
+Thumbs.db
+Desktop.ini
+
+# Ignore PowerShell history
+*.ps1.history
+
+# Ignore user-specific files
+*.log
+*.tmp
+*.bak
+
+# Ignore configuration overrides
+ollama-server.conf.local
+
+# Ignore Python virtual environments
+venv/
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
+
+# Ignore node_modules (if applicable)
+node_modules/
+
+# Ignore temporary files
+*.swp
+*.swo
+*.DS_Store
+
+# Ignore build artifacts
+build/
+dist/
+*.exe
+*.dll
+*.out
+*.obj
+*.pdb
+
+# Ignore Git metadata
+.git/
+
+# Ignore other system files
+$RECYCLE.BIN/
+System Volume Information/
